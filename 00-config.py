@@ -1,8 +1,3 @@
-# Databricks notebook source
-# /// script
-# [tool.databricks.environment]
-# environment_version = "6"
-# ///
 dbutils.widgets.text("catalogo", "workspace")
 dbutils.widgets.text("schema", "demo_backlog")
 CATALOGO = dbutils.widgets.get("catalogo")
